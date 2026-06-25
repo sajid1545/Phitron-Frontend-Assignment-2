@@ -1,0 +1,344 @@
+/* Common Style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.92)),
+        url("https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1400&q=80");
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+/* Hero Section */
+.hero-box {
+    background: linear-gradient(135deg, #ff7a18, #ff3d68);
+    border-radius: 24px;
+    padding: 35px 20px;
+    color: white;
+    box-shadow: 0 15px 35px rgba(255, 61, 104, 0.25);
+    margin-bottom: 35px;
+}
+
+.hero-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 32px;
+}
+
+.main-title {
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.hero-text {
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.95;
+}
+
+/* Search Area */
+.search-box {
+    max-width: 650px;
+    margin: 25px auto 0;
+    background-color: white;
+    padding: 8px;
+    border-radius: 50px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.search-box input {
+    border: none;
+    box-shadow: none !important;
+    padding-left: 18px;
+}
+
+.search-box button {
+    border-radius: 50px;
+    padding: 10px 24px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #222, #444);
+    border: none;
+}
+
+.search-box button:hover {
+    background: linear-gradient(135deg, #111, #333);
+}
+
+/* Drink Card */
+.drink-card {
+    height: 100%;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
+    transition: 0.3s ease;
+}
+
+.drink-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.14);
+}
+
+.drink-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.drink-name {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.category-badge {
+    display: inline-block;
+    background-color: #fff3e8;
+    color: #ff6b00;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 50px;
+    margin-bottom: 10px;
+}
+
+.instruction-text {
+    font-size: 14px;
+    color: #666;
+}
+
+.card-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.add-btn {
+    background: linear-gradient(135deg, #10b981, #059669);
+    border: none;
+    font-weight: 600;
+}
+
+.add-btn:disabled {
+    background: #adb5bd;
+    border: none;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.details-btn {
+    font-weight: 600;
+}
+
+/* Cart Card */
+.cart-card {
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
+    position: sticky;
+    top: 20px;
+    overflow: hidden;
+}
+
+.cart-header {
+    background: linear-gradient(135deg, #222, #444);
+    color: white;
+    padding: 22px 24px;
+}
+
+.cart-header h4 {
+    margin: 0;
+    font-weight: 700;
+}
+
+.cart-body {
+    padding: 24px;
+}
+
+.count-box {
+    background-color: #f5f7fb;
+    border-radius: 16px;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.count-badge {
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 50px;
+}
+
+/* Cart Item */
+.cart-item {
+    background-color: #f8f9fa;
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.cart-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.cart-serial {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.cart-img {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.cart-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.remove-btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background-color: #ffe8ec;
+    color: #e63946;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+.remove-btn:hover {
+    background-color: #e63946;
+    color: white;
+}
+
+.empty-text {
+    color: #888;
+    font-size: 14px;
+    background-color: #f8f9fa;
+    padding: 14px;
+    border-radius: 14px;
+}
+
+.cart-note {
+    color: #888;
+    font-size: 14px;
+}
+
+/* Loading and Not Found */
+#loadingText {
+    display: none;
+}
+
+.not-found {
+    background-color: white;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.not-found i {
+    font-size: 45px;
+    color: #ff3d68;
+    margin-bottom: 12px;
+}
+
+/* Modal */
+.modal-content {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #ff7a18, #ff3d68);
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.modal-img {
+    border-radius: 16px;
+}
+
+.info-line {
+    background-color: #f8f9fa;
+    padding: 10px 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.info-line strong {
+    color: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .search-box {
+        border-radius: 18px;
+    }
+
+    .search-box .input-group {
+        flex-direction: column;
+    }
+
+    .search-box input {
+        width: 100%;
+        margin-bottom: 8px;
+        text-align: center;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .card-buttons {
+        flex-direction: column;
+    }
+
+    .cart-body {
+        padding: 18px;
+    }
+}
